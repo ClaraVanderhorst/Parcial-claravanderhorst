@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+margin: 0;
+ background-color: #ecabd6
+}
+
+
+
+header{
+     margin: 0;
+    color: rgb(211, 8, 110);
+    width: 100%;
+
+
+}
+h1{
+margin-top: 0;
+text-align: left;
+
+}
+
+
+  nav a{
+ margin: 10px;
+background-color: rgb(204, 102, 163);
+color: white;
+border-radius: 5px;
+padding: 10px 20px;
+text-decoration: none;
+display: inline-block;
+
+
+}
+
+#contenedor-principal{
+  width: 85%;
+  margin: 0 auto;
+}
+
+
+#contenedor-principal img{
+  width: 100%;
+  height: auto;
+  border-radius: 2%;
+  display: block;  
+}
+
+.barbie-online {
+  display: block;        
+  width: 85%;              
+  margin: 0 auto;      
+}
+
+
+
+.barbie-online h2 {
+ margin-top: 20px;
+  color: rgb(165, 43, 122);
+
+}
+
+.barbie-online p {
+  color: #500233;
+  
+}
+
+
+
+.fotos-online {
+  display: flex;           
+  justify-content: center;  
+  gap: 20px;                
+}
+
+.fotos-online img {
+  width: 30%;       
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid rgba(97, 18, 146, 0.25);
+  margin-top: 30px;
+}
+
+.fenomeno-contacto{
+  width: 83.33%;
+  height: auto;
+  margin: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+
+
+
+.fenomeno-barbie h2{
+  margin: 0;
+  color: #b30059;             
+  text-align: left;
+}
+.fenomeno-barbie p{
+  margin: 0;
+  color: #500233;
+}
+
+
+.fenomeno-barbie .mail{
+    margin-top: 20px;
+  display: inline-block;
+  padding: 12px 22px;
+  background: #430633;       
+  color: #fff;
+text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(101, 3, 100, 0.3);
+}
+
+
+.fenomeno-contacto .casa img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;           
+ 
+}
+
+.datos.items{
+  width: 48%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;    
+  gap: 0; }
+
+.datos.items .item{ width: 48%; 
+height: auto;}
+
+ .item h3{
+  margin: 0;
+  color: #b30059; 
+}
+ .item p{
+  margin: 0;
+  color: #500233;
+}
+
+footer{
+  background-color: rgb(135, 9, 72);
+  width: 100vw;
+  height: 200px;
+  margin-top: 60px;
+}
+
+@media (max-width: 992px){
+  .fenomeno-contacto{ gap: 24px; }
+   .fotos-online{ gap: 16px; }
+}
+
+@media (max-width: 768px){
+  
+  .fotos-online {
+    flex-direction: column;   
+    align-items: center;      
+  }
+  .fotos-online img {
+    width: 80%;              
+  }
+    .fenomeno-contacto{
+    flex-direction: column;      
+    gap: 16px;
+  }
+  .fenomeno-barbie,
+  .datos.items{ width: 100%; }
+
+}
+
+
